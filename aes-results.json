@@ -1,0 +1,44 @@
+[
+  {
+    "bytes": 1024,
+    "mode": "gcm",
+    "seal_ms": 0.077,
+    "open_ms": 0.076,
+    "py_peak_kib": 7.8
+  },
+  {
+    "bytes": 1024,
+    "mode": "cbc",
+    "seal_ms": 0.102,
+    "open_ms": 0.099,
+    "py_peak_kib": 10.3
+  },
+  {
+    "bytes": 131072,
+    "mode": "gcm",
+    "seal_ms": 0.666,
+    "open_ms": 1.117,
+    "py_peak_kib": 727.1
+  },
+  {
+    "bytes": 131072,
+    "mode": "cbc",
+    "seal_ms": 0.904,
+    "open_ms": 1.03,
+    "py_peak_kib": 983.9
+  },
+  {
+    "bytes": 1048576,
+    "mode": "gcm",
+    "seal_ms": 4.217,
+    "open_ms": 5.59,
+    "py_peak_kib": 5804.4
+  },
+  {
+    "bytes": 1048576,
+    "mode": "cbc",
+    "seal_ms": 7.088,
+    "open_ms": 8.307,
+    "py_peak_kib": 7853.3
+  }
+]
